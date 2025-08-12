@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        td:last-child{text-align:right;}
+
+        th {
+            background-color: yellow;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+        .total-row td{
+            background-color: yellow;
+            font-weight: bold;
+            text-align: right;
+        }
+        h2 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Employee Table</h2>
+
+<table>
+    <tr>
+        <th>Department</th>
+        <th>Name</th>
+        <th>E-mail</th>
+        <th>Years of Service</th>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>Editorial</b></td>
+        <td>Joel Murach</td>
+        <td>joelmurach@yahoo.com</td>
+        <td>22</td>
+    </tr>
+    <tr class="highlight">
+        <td>Anne Boehm</td>
+        <td>anne@murach.com</td>
+        <td>34</td>
+    </tr>
+    <tr>
+        <td>Zak Ruvalcaba</td>
+        <td>zak@mobilemedia.com</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>Marketing</b></td>
+        <td class="highlight">Judy Taylor</td>
+        <td class="highlight">judy@murach.com</td>
+        <td class="highlight">39</td>
+    </tr>
+    <tr>
+        <td>Cyndi Vasquez</td>
+        <td>cyndi@murach.com</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>Customer Service</b></td>
+        <td class="highlight">Kelly Slivkoff</td>
+        <td class="highlight">kelly@murach.com</td>
+        <td class="highlight">25</td>
+    </tr>
+    <tr>
+        <td>Juliette Baylon</td>
+        <td>juliette@murach.com</td>
+        <td>1</td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="3">Total Years of Service</td>
+        <td>105</td>
+    </tr>
+</table>
+
+</body>
+</html>

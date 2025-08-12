@@ -1,0 +1,23 @@
+*{margin:0;box-sizing: border-box;}
+.d-flex{display: flex;}
+.w-50{width:50%;}
+.w-33{width:33.33%;}
+.w-25{width:25%;}
+.h-300{height: 300px;}
+.bg-red{background-color: red;}
+.bg-blue{background-color: blue;}
+.bg-yellow{background-color: yellow;}
+.bg-orange{background-color: orange;}
+.bg-pink{background-color:pink ;}
+.bg-green{background-color:green ;}
+.bg-purple{background-color:purple ;}
+.bg-black{background-color:black;}
+.bg-lavender{background-color:rgb(86, 86, 90);}
+p{
+    font-size: 2rem;
+     font-family:Arial, Helvetica, sans-serif ;
+}
+img{
+    height: 300px;
+    width:100%;
+}

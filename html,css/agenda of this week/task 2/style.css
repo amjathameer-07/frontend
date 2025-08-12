@@ -1,0 +1,23 @@
+*{margin:0;box-sizing: border-box;}
+body {
+      
+      background-color: #f2f0f0;
+      padding: 20px;
+    }
+.br-30{border-radius: 30px;}
+.br-50p{border-radius: 50%;}
+.m-10{margin: 10px;}
+.rectangle{width: 200px;height: 150px;background-color: rgb(94, 5, 107);}
+.square{width:200px;height: 200px;background-color: rgb(95, 78, 37);}
+.parallelogram {width: 200px;height: 150px;transform: skew(20deg);background-color: rgb(242, 52, 52);}
+.trapezoid {border-bottom: 100px solid blueviolet;border-left: 50px solid transparent;border-right: 50px solid transparent;
+    height:0px;width:200px;}
+.triangleup {width: 0;height: 0;
+	border-left: 75px solid transparent;border-right: 75px solid transparent;border-bottom: 200px solid rgb(27, 27, 7);}
+.triangledown {width: 0;height: 0;
+	border-left: 75px solid transparent;border-right: 75px solid transparent;border-top: 200px solid rgb(19, 234, 27);}
+.triangleleft {width: 0;height: 0;
+	border-top: 75px solid transparent;border-right: 200px solid gold;border-bottom: 75px solid transparent;}
+.triangleright {width: 0;height: 0;
+	border-top: 75px solid transparent;
+	border-left: 200px solid rgb(17, 23, 69);border-bottom: 75px solid transparent;}
